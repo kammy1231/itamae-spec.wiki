@@ -43,7 +43,7 @@ $ aws configure [profile]
 ```
 
 
-## Node Attributes
+## How to use Tasks
 Attributes of the application order, `recipes <-> recipes -> environments -> nodes`   
 Attributes is most priority of that is nodes.
 
@@ -152,9 +152,7 @@ $ cat tmp-nodes/sample.json
 }
 ```
 
-## Serverspec
-- Node you run the itamae will Serverspec is executable
-- specfile: site-cookbooks/a_layer/docker/spec/default_spec.rb
+_Run Serverspec_
 ```
 $ rake spec:node
  INFO : Start serverspec_task to sample
