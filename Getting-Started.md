@@ -47,7 +47,7 @@ $ aws configure [profile]
 Attributes of the application order, `recipes <-> recipes -> environments -> nodes`   
 Attributes is most priority of that is nodes.
 
-- Create environment attributes in JSON format
+_Create environment attributes in JSON format_
 - environments/env.json
 ```
 {
@@ -62,7 +62,7 @@ Attributes is most priority of that is nodes.
 }
 ```
 
-- Create node attributes in JSON format
+_Create node attributes in JSON format_
 - nodes/wiki/sample.json
 ```
 {
@@ -79,7 +79,7 @@ Attributes is most priority of that is nodes.
 }
 ```
 
-- Create recipe attributes in JSON format
+_Create recipe attributes in JSON format_
 - cookbooks/sample/attributes/default.json
 ```
 {
@@ -89,7 +89,8 @@ Attributes is most priority of that is nodes.
   }
 }
 ```
-_Craete a role_
+
+_Craete a role file in JSON format_
 - roles/sample.json
 ```
 {
@@ -98,6 +99,8 @@ _Craete a role_
   ]
 }
 ```
+
+_Create a recipe file
 
 _How to Change Target_
 - You can select a directory under the `nodes` as a target
