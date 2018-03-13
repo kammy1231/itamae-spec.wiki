@@ -48,7 +48,7 @@ Attributes of the application order, `recipes <-> recipes -> environments -> nod
 Attributes is most priority of that is nodes.
 
 _Create environment attributes in JSON format_
-- environments/env.json
+- `environments/env.json`
 ```
 {
   "environments": {
@@ -63,7 +63,7 @@ _Create environment attributes in JSON format_
 ```
 
 _Create node attributes in JSON format_
-- nodes/wiki/sample.json
+- `nodes/wiki/sample.json`
 ```
 {
   "run_list": [
@@ -80,7 +80,7 @@ _Create node attributes in JSON format_
 ```
 
 _Create recipe attributes in JSON format_
-- cookbooks/sample/attributes/default.json
+- `cookbooks/sample/attributes/default.json`
 ```
 {
   "sample": {
@@ -91,7 +91,7 @@ _Create recipe attributes in JSON format_
 ```
 
 _Craete a role file in JSON format_
-- roles/sample.json
+- `roles/sample.json`
 ```
 {
   "run_list": [
@@ -100,7 +100,8 @@ _Craete a role file in JSON format_
 }
 ```
 
-_Create a recipe file
+_Create a recipe file_
+- `cookbooks/sample/recipes/default.rb`
 
 _How to Change Target_
 - You can select a directory under the `nodes` as a target
