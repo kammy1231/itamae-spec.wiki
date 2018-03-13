@@ -131,7 +131,7 @@ $ rake itamae:sample
  INFO : itamae_task is completed.
 ```
 
-_Results example of attribute has been applied_
+_Each attribute is a merged in tmp-node file_
 ```
 $ cat tmp-nodes/sample.json
 {
