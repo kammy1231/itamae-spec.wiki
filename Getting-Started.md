@@ -20,16 +20,16 @@ $ gem install itamae-spec
 
 ## New project
 ```
-$ itamae init [your-project-name]
+$ itamae-spec init [your-project-name]
 ```
 
 ## New cookbook
 ```
-$ itamae generate cookbook [cookbook]
+$ itamae-spec generate cookbook [cookbook]
 ```
-or
+or:
 ```
-$ itamae g cookbook [cookbook]
+$ itamae-spec g cookbook [cookbook]
 ```
 
 ## Use AWS resouces
@@ -128,7 +128,7 @@ $ rake itamae:sample
  INFO : Output attributes log file to: tmp-nodes/sample.json
  INFO : Run List is [role[sample]]
  INFO : Run List expands to [sample]
- INFO : bundle exec itamae ssh -h sample -u ec2-user -p 22 -i keys/sample.pem -j tmp-nodes/sample.json --shell=bash cookbooks/sample/recipes/default.rb
+ INFO : bundle exec itamae-spec ssh -h sample -u ec2-user -p 22 -i keys/sample.pem -j tmp-nodes/sample.json --shell=bash cookbooks/sample/recipes/default.rb
  INFO : Starting Itamae...
  INFO : Loading node data from /Users/kammy/sample_project/tmp-nodes/sample.json...
 ...
