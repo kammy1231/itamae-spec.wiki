@@ -32,7 +32,7 @@ or:
 $ itamae-spec g cookbook [cookbook]
 ```
 
-## Use AWS resouces
+## Setting ready for use AWS Resouces
 - Using awscli
 ```
 $ aws configure
