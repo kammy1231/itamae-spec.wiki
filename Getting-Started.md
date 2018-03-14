@@ -18,12 +18,12 @@ Or install it yourself as:
 $ gem install itamae-spec
 ```
 
-## New project
+## Create a new project
 ```
 $ itamae-spec init [your-project-name]
 ```
 
-## New cookbook
+## Create a new cookbook
 ```
 $ itamae-spec generate cookbook [cookbook]
 ```
