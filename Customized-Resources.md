@@ -2,7 +2,7 @@
 - s3_file
 ```ruby
 s3_file "/file/to/path/sample_file.txt" do
-  action :create                          # :create, :delete, :edit, default=>:create
+  action :create                          # :create, :delete, :edit, :nothing, default=>:create
   object_key "object/key/sample_file.txt" # required
   bucket "my-s3-bucket"                   # required
   region "ap-northeast-1"                 # required
