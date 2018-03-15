@@ -15,5 +15,6 @@ s3_file "/file/to/path/sample_file.txt" do
   mode "644"
   owner "root"
   group "root"
+  block                                   # =>Proc, default=>{}
 end
 ```
