@@ -3,7 +3,7 @@
 ### Actions
 - :create
 - :nothing
-### Example
+### Examples
 ```ruby
 s3_file "/file/to/path/sample_file.txt" do
   action :create                          # default=>:create
