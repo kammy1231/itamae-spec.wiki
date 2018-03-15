@@ -1,7 +1,7 @@
 ## Customized Resources
-- s3file
+- s3_file
 ```ruby
-s3file "/file/to/path/sample_file.txt" do
+s3_file "/file/to/path/sample_file.txt" do
   action :create                          # :create, :delete, :edit, default=>:create
   object_key "object/key/sample_file.txt" # required
   bucket "my-s3-bucket"                   # required
@@ -11,5 +11,4 @@ s3file "/file/to/path/sample_file.txt" do
   owner "root"
   group "root"
 end
-
 ```
