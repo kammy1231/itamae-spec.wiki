@@ -2,8 +2,6 @@
 ## s3_file
 ### Actions
 - :create
-- :delete
-- :edit
 - :nothing
 ```ruby
 s3_file "/file/to/path/sample_file.txt" do
