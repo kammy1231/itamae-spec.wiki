@@ -1,8 +1,13 @@
-## Customized Resources
-- s3_file
+# Customized Resources
+## s3_file
+### Actions
+- :create
+- :delete
+- :edit
+- :nothing
 ```ruby
 s3_file "/file/to/path/sample_file.txt" do
-  action :create                          # :create, :delete, :edit, :nothing, default=>:create
+  action :create                          # default=>:create
   object_key "object/key/sample_file.txt" # required
   bucket "my-s3-bucket"                   # required
   region "ap-northeast-1"                 # required
