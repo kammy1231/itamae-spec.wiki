@@ -3,6 +3,7 @@
 - :create
 - :upsert
 - :delete
+- :nothing
 ### Examples
 - Create a `A` record
 ```ruby
