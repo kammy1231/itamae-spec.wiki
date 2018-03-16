@@ -17,18 +17,18 @@ s3_file "/file/to/path/sample_file.txt" do
 end
 ```
 
-
-- aws_route53_rrset
-- require: `region, hosted_zone_id, type, value`
-- option: `ttl, failover, health_check_id, traffic_policy_instance_id`
+## route53_record
+### Actions
+- create
+- upsert
+- delete
+### Examples
 ```ruby
-aws_route53_rrset "route53 rrset sample" do
-  action :create
+route53_record "record-name.exmaple.com do
+  hosted_zone_id "HOSTEDZONEID"
   region "ap-northeast-1"
-  hosted_zone_id "Z333TG13XXXXX"
-  name    "node01.kammy.com."
-  type    "A"
-  ttl     300
-  value   "10.0.0.1" # String or Array
-end
+  ttl 60
+  value "205.0.2.44"
+  type "A"
+endend
 ```
