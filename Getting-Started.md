@@ -158,7 +158,7 @@ $ cat tmp-nodes/sample.json
 
 _Run Serverspec_
 ```
-$ rake spec:node
+$ rake spec:sample
  INFO : Start serverspec_task to sample
  INFO : Output attributes log file to: tmp-nodes/sample.json
  INFO : Run List is [role[sample]]
