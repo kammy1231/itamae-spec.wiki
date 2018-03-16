@@ -7,8 +7,9 @@
 ### Examples
 - Create a `A` record
 ```ruby
-route53_record "record-name.exmaple.com" do
+route53_record "ex.exmaple.com" do
   action :create                    # default=>:create
+  # record_name "ex.exmaple.com"    # default=>(name of resource)
   hosted_zone_id "HOSTEDZONEID"     # required
   region "ap-northeast-1"           # required
   profile "aws-credentials-profile" # default=>"default"
