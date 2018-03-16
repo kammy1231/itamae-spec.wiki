@@ -14,4 +14,5 @@ route53_record "record-name.exmaple.com" do
   ttl 60                            # =>Integer, required
   value "205.0.2.44"                # =>String or Array of String, required
   type "A"                          # required
-end```
+end
+```
