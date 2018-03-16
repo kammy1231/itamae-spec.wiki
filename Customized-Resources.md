@@ -1,3 +1,5 @@
+## Resouce Type
+[s3_file resource]()
 # Customized Resources
 ## s3_file
 ### Actions
